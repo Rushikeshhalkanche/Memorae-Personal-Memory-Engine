@@ -1,0 +1,138 @@
+{
+  "query": "Summarize everything related to the UIE proposal.",
+  "answer": [
+    "#growth Sonal: After Q2 launch review, send the owner table to marketing ops.",
+    "UIE proposal review with Nina Apr 13 14:30 IST. Location: Northstar Meet.",
+    "Add failure modes to the UIE proposal before Nina review.",
+    "After UIE proposal delivery, create an internal FAQ from the objections Nina raises.",
+    "#uieng Aarav: Ignore my earlier deadline note. UIE proposal is now due Monday Apr 13 15:00 IST, not Friday Apr 10.",
+    "Nina: One correction: call it Unified Intelligence Engine in the external proposal. UIE is fine internally.",
+    "#infra Dev: Retry-budget decision needs to be written up before we claim sub-2s retrieval in the proposal.",
+    "Calendar update: UIE proposal review with Nina moved from Apr 10 16:00 to Apr 13 14:30 IST. Location: Northstar Meet.",
+    "Aarav: Need to handle school upload before it slips again.",
+    "Aarav: Need to handle insurance renewal before it slips again."
+  ],
+  "selected_context": [
+    {
+      "timestamp": "2026-04-15 06:15:00+00:00",
+      "source": "slack",
+      "content": "#growth Sonal: After Q2 launch review, send the owner table to marketing ops."
+    },
+    {
+      "timestamp": "2026-04-13 09:00:00+00:00",
+      "source": "calendar",
+      "content": "UIE proposal review with Nina Apr 13 14:30 IST. Location: Northstar Meet."
+    },
+    {
+      "timestamp": "2026-04-15 07:10:00+00:00",
+      "source": "whatsapp",
+      "content": "Aarav: Actually don't book the dentist for Thursday morning if the UIE fallout meeting appears."
+    },
+    {
+      "timestamp": "2026-04-14 06:00:00+00:00",
+      "source": "calendar",
+      "content": "UIE design critique Apr 14 11:30 IST. Bring empty-state storyboard."
+    },
+    {
+      "timestamp": "2026-04-13 07:00:00+00:00",
+      "source": "calendar",
+      "content": "UIE appendix working block scheduled for Apr 13 12:30 IST."
+    },
+    {
+      "timestamp": "2026-04-11 05:35:00+00:00",
+      "source": "notion",
+      "content": "Add failure modes to the UIE proposal before Nina review."
+    },
+    {
+      "timestamp": "2026-04-12 11:30:00+00:00",
+      "source": "notion",
+      "content": "After UIE proposal delivery, create an internal FAQ from the objections Nina raises."
+    },
+    {
+      "timestamp": "2026-04-13 04:00:00+00:00",
+      "source": "calendar",
+      "content": "Engineering leadership standup Apr 13 09:30 IST. Agenda includes ingest latency and UIE rollout date."
+    },
+    {
+      "timestamp": "2026-04-09 07:55:00+00:00",
+      "source": "slack",
+      "content": "#uieng Aarav: Ignore my earlier deadline note. UIE proposal is now due Monday Apr 13 15:00 IST, not Friday Apr 10."
+    },
+    {
+      "timestamp": "2026-04-11 08:00:00+00:00",
+      "source": "gmail",
+      "content": "Northstar ELT Assistant: Please send Nina the UIE appendix at least one hour before ELT prep."
+    },
+    {
+      "timestamp": "2026-04-11 07:15:00+00:00",
+      "source": "gmail",
+      "content": "Northstar ELT Assistant: Nina will discuss UIE risk at Apr 13 15:30 IST ELT prep if she receives the appendix first."
+    },
+    {
+      "timestamp": "2026-04-12 15:00:00+00:00",
+      "source": "gmail",
+      "content": "Aarav to Rhea: For junior interviews, I want a debugging exercise before any system design talk."
+    },
+    {
+      "timestamp": "2026-04-10 05:25:00+00:00",
+      "source": "gmail",
+      "content": "Nina: One correction: call it Unified Intelligence Engine in the external proposal. UIE is fine internally."
+    },
+    {
+      "timestamp": "2026-04-09 15:10:00+00:00",
+      "source": "slack",
+      "content": "#infra Dev: Retry-budget decision needs to be written up before we claim sub-2s retrieval in the proposal."
+    },
+    {
+      "timestamp": "2026-04-09 08:35:00+00:00",
+      "source": "calendar",
+      "content": "Calendar update: UIE proposal review with Nina moved from Apr 10 16:00 to Apr 13 14:30 IST. Location: Northstar Meet."
+    },
+    {
+      "timestamp": "2026-04-11 13:30:00+00:00",
+      "source": "calendar",
+      "content": "Calendar cancellation: Apr 12 UIE work block removed. Conflict with apartment maintenance visit."
+    },
+    {
+      "timestamp": "2026-04-10 06:30:00+00:00",
+      "source": "gmail",
+      "content": "Cedric: Do not use the old $42k procurement estimate. Updated UIE licensing estimate is $48.5k for year one."
+    },
+    {
+      "timestamp": "2026-04-08 01:04:00+00:00",
+      "source": "whatsapp",
+      "content": "Aarav: Need to handle school upload before it slips again."
+    },
+    {
+      "timestamp": "2026-04-07 23:51:00+00:00",
+      "source": "sms",
+      "content": "Package delivered to front desk."
+    },
+    {
+      "timestamp": "2026-04-05 12:03:00+00:00",
+      "source": "whatsapp",
+      "content": "Aarav: Need to handle insurance renewal before it slips again."
+    }
+  ],
+  "reasoning": {
+    "why_selected": [
+      "#growth Sonal: After Q2 launch review, send the owner table to marketing ops.",
+      "UIE proposal review with Nina Apr 13 14:30 IST. Location: Northstar Meet.",
+      "Add failure modes to the UIE proposal before Nina review.",
+      "After UIE proposal delivery, create an internal FAQ from the objections Nina raises.",
+      "#uieng Aarav: Ignore my earlier deadline note. UIE proposal is now due Monday Apr 13 15:00 IST, not Friday Apr 10."
+    ],
+    "why_ignored": [
+      "Aarav: Actually don't book the dentist for Thursday morning if the UIE fallout meeting appears.",
+      "UIE design critique Apr 14 11:30 IST. Bring empty-state storyboard.",
+      "UIE appendix working block scheduled for Apr 13 12:30 IST.",
+      "Engineering leadership standup Apr 13 09:30 IST. Agenda includes ingest latency and UIE rollout date.",
+      "Northstar ELT Assistant: Please send Nina the UIE appendix at least one hour before ELT prep."
+    ],
+    "uncertainty": "Deadline inference and missing explicit completion."
+  },
+  "eval": {
+    "precision": 1.0,
+    "context_reduction": 0.9
+  }
+}

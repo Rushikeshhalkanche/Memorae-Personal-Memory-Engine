@@ -1,0 +1,135 @@
+{
+  "query": "What should I focus on today?",
+  "answer": [
+    "Karan: I cannot pick Pari on Apr 15 after all. Flight moved. You need to leave by 17:20 for the parent-teacher call.",
+    "#product Maya: Need the empty-state copy choices by Tuesday morning or I will pick the safest default.",
+    "Aarav: Need to send the school payment receipt before I forget again.",
+    "Aarav: I like reminders with a concrete next action, not just 'work on proposal'.",
+    "Rhea: I need the senior/junior scoring split by Apr 12 so recruiting can schedule interviews next week.",
+    "Nina: Please loop Ravi on external-safe diagrams. He knows which Northstar reviewers are allergic to architecture sprawl.",
+    "Aarav to Nina: I will keep UIE crisp; you said you prefer a recommendation plus the two strongest risks."
+  ],
+  "selected_context": [
+    {
+      "timestamp": "2026-04-15 04:30:00+00:00",
+      "source": "calendar",
+      "content": "Interview calibration Apr 15 10:00 IST. Candidate packets depend on the rubric."
+    },
+    {
+      "timestamp": "2026-04-15 08:00:00+00:00",
+      "source": "gmail",
+      "content": "Rhea: If I do not reply to the rubric by Tuesday morning, remind me before the hiring sync."
+    },
+    {
+      "timestamp": "2026-04-13 09:40:00+00:00",
+      "source": "whatsapp",
+      "content": "Karan: I cannot pick Pari on Apr 15 after all. Flight moved. You need to leave by 17:20 for the parent-teacher call."
+    },
+    {
+      "timestamp": "2026-04-13 10:20:00+00:00",
+      "source": "whatsapp",
+      "content": "Mom: Remind me after dinner if I forget to send the cardiology report photo."
+    },
+    {
+      "timestamp": "2026-04-12 04:20:00+00:00",
+      "source": "gmail",
+      "content": "Ravi: Data room access is waiting on external-safe diagrams, not on procurement anymore."
+    },
+    {
+      "timestamp": "2026-04-12 15:00:00+00:00",
+      "source": "gmail",
+      "content": "Aarav to Rhea: For junior interviews, I want a debugging exercise before any system design talk."
+    },
+    {
+      "timestamp": "2026-04-11 11:45:00+00:00",
+      "source": "slack",
+      "content": "#product Maya: Need the empty-state copy choices by Tuesday morning or I will pick the safest default."
+    },
+    {
+      "timestamp": "2026-04-11 00:04:00+00:00",
+      "source": "calendar",
+      "content": "Focus block scheduled for Apr 14 12:30 IST."
+    },
+    {
+      "timestamp": "2026-04-10 04:10:00+00:00",
+      "source": "gmail",
+      "content": "Priya: Friendly nudge on the Southridge redlines you said you would send this week."
+    },
+    {
+      "timestamp": "2026-04-11 04:15:00+00:00",
+      "source": "slack",
+      "content": "#legal Priya: Southridge clause 8 is approved now. The SOW is no longer blocked on legal."
+    },
+    {
+      "timestamp": "2026-04-09 10:20:00+00:00",
+      "source": "whatsapp",
+      "content": "Aarav: Need to send the school payment receipt before I forget again."
+    },
+    {
+      "timestamp": "2026-04-09 06:40:00+00:00",
+      "source": "whatsapp",
+      "content": "Aarav: I like reminders with a concrete next action, not just 'work on proposal'."
+    },
+    {
+      "timestamp": "2026-04-07 08:25:00+00:00",
+      "source": "gmail",
+      "content": "Rhea: I need the senior/junior scoring split by Apr 12 so recruiting can schedule interviews next week."
+    },
+    {
+      "timestamp": "2026-04-08 14:45:00+00:00",
+      "source": "gmail",
+      "content": "Webinar reminder: join us for a panel on distributed teams and asynchronous rituals."
+    },
+    {
+      "timestamp": "2026-04-06 20:00:00+00:00",
+      "source": "calendar",
+      "content": "Focus block scheduled for Apr 14 15:00 IST."
+    },
+    {
+      "timestamp": "2026-04-06 16:40:00+00:00",
+      "source": "slack",
+      "content": "#random Jules: Found a typo in the cafeteria sign and now I cannot unsee it."
+    },
+    {
+      "timestamp": "2026-04-04 13:35:00+00:00",
+      "source": "gmail",
+      "content": "Nina: Please loop Ravi on external-safe diagrams. He knows which Northstar reviewers are allergic to architecture sprawl."
+    },
+    {
+      "timestamp": "2026-04-05 10:15:00+00:00",
+      "source": "whatsapp",
+      "content": "Aarav: I owe Mom the cardiology report summary before her Tuesday appointment."
+    },
+    {
+      "timestamp": "2026-04-05 05:25:00+00:00",
+      "source": "whatsapp",
+      "content": "Aarav: I hate back-to-back calls without ten minutes to reset. Please keep buffers when possible."
+    },
+    {
+      "timestamp": "2026-04-04 06:30:00+00:00",
+      "source": "gmail",
+      "content": "Aarav to Nina: I will keep UIE crisp; you said you prefer a recommendation plus the two strongest risks."
+    }
+  ],
+  "reasoning": {
+    "why_selected": [
+      "Karan: I cannot pick Pari on Apr 15 after all. Flight moved. You need to leave by 17:20 for the parent-teacher call.",
+      "#product Maya: Need the empty-state copy choices by Tuesday morning or I will pick the safest default.",
+      "Aarav: Need to send the school payment receipt before I forget again.",
+      "Aarav: I like reminders with a concrete next action, not just 'work on proposal'.",
+      "Rhea: I need the senior/junior scoring split by Apr 12 so recruiting can schedule interviews next week."
+    ],
+    "why_ignored": [
+      "Interview calibration Apr 15 10:00 IST. Candidate packets depend on the rubric.",
+      "Rhea: If I do not reply to the rubric by Tuesday morning, remind me before the hiring sync.",
+      "Mom: Remind me after dinner if I forget to send the cardiology report photo.",
+      "Ravi: Data room access is waiting on external-safe diagrams, not on procurement anymore.",
+      "Aarav to Rhea: For junior interviews, I want a debugging exercise before any system design talk."
+    ],
+    "uncertainty": "Deadline inference and missing explicit completion."
+  },
+  "eval": {
+    "precision": 1.0,
+    "context_reduction": 0.9
+  }
+}

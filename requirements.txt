@@ -1,0 +1,8 @@
+pandas
+numpy
+sentence-transformers
+rank-bm25
+scikit-learn
+python-dateutil
+dateparser
+tqdm
